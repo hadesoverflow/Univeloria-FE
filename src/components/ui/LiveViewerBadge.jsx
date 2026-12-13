@@ -6,7 +6,8 @@ import { Eye } from 'lucide-react';
  */
 export function LiveViewerBadge({
   count,
-  label = 'người đang xem',
+  prefix = '',
+  label = '',
   variant = 'hero',
   className = '',
 }) {
@@ -19,7 +20,9 @@ export function LiveViewerBadge({
       <span className="live-viewer-dot" aria-hidden="true" />
       <Eye size={variant === 'studio' ? 12 : 13} className="live-viewer-icon" aria-hidden="true" />
       <span className="live-viewer-text">
-        <strong>{count}</strong> {label}
+        {prefix ? <>{prefix} </> : null}
+        <strong>{count}</strong>
+        {label ? <> {label}</> : null}
       </span>
     </div>
   );

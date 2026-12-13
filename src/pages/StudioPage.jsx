@@ -864,7 +864,7 @@ export function StudioPage({
             <div className="panel2-header-right">
               <LiveViewerBadge
                 count={LIVE_VIEWER_COUNTS.STUDIO}
-                label="người đang xem"
+                prefix="Tổng lượt truy cập:"
                 variant="studio"
               />
               <span className="panel2-status-pill">

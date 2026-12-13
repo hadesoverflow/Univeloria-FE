@@ -74,7 +74,7 @@ export function UnifiedFooter({ navigateTo }) {
         <p>© 2026 UNIVELORIA®. Bản quyền thuộc về thương hiệu rèm cửa cao cấp UNIVELORIA.</p>
         <LiveViewerBadge
           count={LIVE_VIEWER_COUNTS.SITE}
-          label="người đang xem web"
+          prefix="Tổng lượt truy cập web:"
           variant="footer"
         />
         <div className="footer-links">

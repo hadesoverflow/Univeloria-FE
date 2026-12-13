@@ -61,7 +61,7 @@ export function HomePage({ navigateTo }) {
 
             <LiveViewerBadge
               count={LIVE_VIEWER_COUNTS.SITE}
-              label="người đang xem web"
+              prefix="Tổng lượt truy cập web:"
               variant="hero"
             />
           </div>
