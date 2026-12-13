@@ -8,6 +8,8 @@ import {
 } from 'lucide-react';
 import { Header } from '../components/layout/Header';
 import { MusicPlayerButton } from '../components/audio/MusicPlayerButton';
+import { LiveViewerBadge } from '../components/ui/LiveViewerBadge';
+import { LIVE_VIEWER_COUNTS } from '../utils/constants';
 
 export function HomePage({ navigateTo }) {
   return (
@@ -56,6 +58,12 @@ export function HomePage({ navigateTo }) {
                 </span>
               </button>
             </div>
+
+            <LiveViewerBadge
+              count={LIVE_VIEWER_COUNTS.SITE}
+              label="người đang xem web"
+              variant="hero"
+            />
           </div>
         </div>
 

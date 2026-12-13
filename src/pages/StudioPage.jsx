@@ -6,6 +6,8 @@ import { curtainTypes, fabricSamples, fabricCurtainSamples, rollerCurtainSamples
 import { RoomCurtain3DViewer } from '../components/studio/RoomCurtain3DViewer';
 import { analyzeRoomPhoto, determineCurtainRecommendations } from '../utils/aiRoomAnalyzer';
 import { WindowMeasurementGuideModal } from '../components/ui/WindowMeasurementGuideModal';
+import { LiveViewerBadge } from '../components/ui/LiveViewerBadge';
+import { LIVE_VIEWER_COUNTS } from '../utils/constants';
 import { 
   Eye, 
   Sparkles, 
@@ -860,6 +862,11 @@ export function StudioPage({
               <span>Không gian 3D của bạn</span>
             </div>
             <div className="panel2-header-right">
+              <LiveViewerBadge
+                count={LIVE_VIEWER_COUNTS.STUDIO}
+                label="người đang xem"
+                variant="studio"
+              />
               <span className="panel2-status-pill">
                 <span className="dot" />
                 <span>3D View Active</span>

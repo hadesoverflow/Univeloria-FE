@@ -1,5 +1,7 @@
 import React, { useState } from 'react';
 import { WindowMeasurementGuideModal } from '../ui/WindowMeasurementGuideModal';
+import { LiveViewerBadge } from '../ui/LiveViewerBadge';
+import { LIVE_VIEWER_COUNTS } from '../../utils/constants';
 
 export function UnifiedFooter({ navigateTo }) {
   const [showMeasureGuide, setShowMeasureGuide] = useState(false);
@@ -70,6 +72,11 @@ export function UnifiedFooter({ navigateTo }) {
 
       <div className="footer-bottom">
         <p>© 2026 UNIVELORIA®. Bản quyền thuộc về thương hiệu rèm cửa cao cấp UNIVELORIA.</p>
+        <LiveViewerBadge
+          count={LIVE_VIEWER_COUNTS.SITE}
+          label="người đang xem web"
+          variant="footer"
+        />
         <div className="footer-links">
           <a href="#contact" onClick={(e) => { e.preventDefault(); navigateTo('contact'); }}>Chính sách bảo mật</a>
           <span className="footer-sep">•</span>

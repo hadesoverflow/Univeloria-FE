@@ -13,3 +13,8 @@ export const STORAGE_KEYS = {
   TOKEN: 'univeloria_token',
   USER: 'univeloria_user',
 };
+
+export const LIVE_VIEWER_COUNTS = {
+  SITE: 174,
+  STUDIO: 63,
+};
