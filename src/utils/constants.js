@@ -15,6 +15,6 @@ export const STORAGE_KEYS = {
 };
 
 export const LIVE_VIEWER_COUNTS = {
-  SITE: 174,
-  STUDIO: 63,
+  SITE: 256,
+  STUDIO: 93,
 };
